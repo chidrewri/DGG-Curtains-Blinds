@@ -66,6 +66,11 @@ export function Contact({ t }: { t: Dictionary }) {
                   <br />
                   {address.town}, {address.province} {address.postalCode}
                 </address>
+                <p className="mt-3 text-navy">
+                  <span className="sr-only">{t.contact.hoursLabel}: </span>
+                  <span className="font-bold">{t.contact.hours}</span>
+                  <span className="block text-sm text-muted">{t.contact.hoursNote}</span>
+                </p>
                 {maps.url && (
                   <a href={maps.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex min-h-9 items-center gap-1.5 font-bold text-gold-ink underline underline-offset-4">
                     <DirectionsIcon className="size-4" />

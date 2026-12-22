@@ -42,6 +42,17 @@ export const siteConfig = {
 
   serviceArea: "Pangasinan",
 
+  /**
+   * Stall opening hours (24-hour time). Confirmed by Charls on 2026-12-22:
+   * open every day 8 AM to 5 PM; holiday hours vary.
+   * The shown wording is in src/content/en.ts and tl.ts (contact.hours).
+   */
+  hours: {
+    days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "08:00",
+    closes: "17:00",
+  },
+
   email: "dggcurtainsblinds@gmail.com",
 
   phones: [
@@ -63,8 +74,8 @@ export const siteConfig = {
     },
     tiktok: {
       label: "DGG Curtains and Blinds",
-      /** Not confirmed yet. Set to e.g. "https://www.tiktok.com/@username" once confirmed. */
-      url: null as string | null,
+      /** Confirmed by Charls on 2026-12-22. */
+      url: "https://www.tiktok.com/@dggcurtainsblinds" as string | null,
     },
   },
 

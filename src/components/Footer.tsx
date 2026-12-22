@@ -27,6 +27,7 @@ export function Footer({ t }: { t: Dictionary }) {
           <h2 className="eyebrow">{t.footer.contact}</h2>
           <address className="mt-4 space-y-2 text-sm not-italic">
             <p>{address.stall}, {address.place}<br />{address.town}, {address.province} {address.postalCode}</p>
+            <p>{t.contact.hours}<br /><span className="text-xs">{t.contact.hoursNote}</span></p>
             <p className="flex flex-col tabular-nums">
               {phones.map((p) => (
                 <a key={p.tel} href={`tel:${p.tel}`} className="py-0.5 hover:text-gold">{p.display}</a>
